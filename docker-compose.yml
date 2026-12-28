@@ -1,0 +1,16 @@
+services:
+  claimcheck:
+    build: .
+    ports:
+      # ClaimCheck has no login, so it listens on this computer only.
+      - "127.0.0.1:8000:8000"
+    environment:
+      OLLAMA_URL: http://host.docker.internal:11434
+      OLLAMA_MODEL: ${OLLAMA_MODEL:-qwen2.5:7b}
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    volumes:
+      - claimcheck:/data
+
+volumes:
+  claimcheck:

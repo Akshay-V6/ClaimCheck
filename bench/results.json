@@ -1,0 +1,85 @@
+{
+  "dataset": "RAGTruth test split",
+  "sentences": 19013,
+  "responses": 2700,
+  "problem_rate_sentences": 0.0819,
+  "problem_rate_responses": 0.3489,
+  "sentence": {
+    "auc": 0.8471,
+    "average_precision": 0.4574,
+    "thorough": {
+      "precision": 0.2227,
+      "recall": 0.7309,
+      "f1": 0.3414
+    },
+    "balanced": {
+      "precision": 0.3627,
+      "recall": 0.5074,
+      "f1": 0.423
+    },
+    "strict": {
+      "precision": 0.4723,
+      "recall": 0.2961,
+      "f1": 0.364
+    },
+    "model_without_rules": {
+      "precision": 0.3998,
+      "recall": 0.5074,
+      "f1": 0.4472
+    },
+    "auc_by_source": {
+      "Data2txt": 0.8393,
+      "QA": 0.8839,
+      "Summary": 0.7719
+    }
+  },
+  "three_way": {
+    "macro_f1": 0.5486,
+    "type_accuracy_when_flagged": 0.838,
+    "confusion_rows_truth": [
+      [
+        16068,
+        420,
+        968
+      ],
+      [
+        295,
+        231,
+        63
+      ],
+      [
+        472,
+        65,
+        431
+      ]
+    ]
+  },
+  "response": {
+    "precision": 0.548,
+    "recall": 0.8429,
+    "f1": 0.6642
+  },
+  "baselines": {
+    "word_overlap_auc": 0.7211,
+    "word_overlap_sentence": {
+      "precision": 0.1585,
+      "recall": 0.6339,
+      "f1": 0.2535
+    },
+    "flag_everything_sentence": {
+      "precision": 0.0819,
+      "recall": 1.0,
+      "f1": 0.1514
+    },
+    "flag_everything_response": {
+      "precision": 0.3489,
+      "recall": 1.0,
+      "f1": 0.5173
+    }
+  },
+  "unseen_domain_auc": {
+    "Data2txt": 0.7128,
+    "QA": 0.8578,
+    "Summary": 0.7304
+  }
+}
